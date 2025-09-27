@@ -1,0 +1,12 @@
+{
+  "name": "wails-template",
+  "outputfilename": "wails-template",
+  "frontend:install": "pnpm install",
+  "frontend:build": "pnpm run build",
+  "frontend:dev:watcher": "pnpm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "jtsang4",
+    "email": "info@jtsang.me"
+  }
+}
